@@ -1,0 +1,9 @@
+  <!-- CUSTOM - ERROR HANDLER SECTION DEFINITION -->
+  <appErrors>
+    <appErrorsSection source="MY APP NAME">
+      <errorChainItem type="FW.ErrorHandler.ErrorPageFlower, FW.ErrorHandler" breakChain="false" parameters="ErrorPage=~/Error.aspx"/>
+      <errorChainItem type="FW.ErrorHandler.ErrorEmailSender, FW.ErrorHandler" breakChain="false" parameters="SMTPHOST=a_smtp_host; User=a_user; Password=a_password; From=from_email_address; To=to_email_address; Subject=a_subject"/>
+      <errorChainItem type="FW.ErrorHandler.ErrorDatabaseWriter, FW.ErrorHandler" breakChain="true"/>
+      <errorChainItem type="FW.ErrorHandler.ErrorEventLogWriter, FW.ErrorHandler" breakChain="true"/>
+    </appErrorsSection>
+  </appErrors>
