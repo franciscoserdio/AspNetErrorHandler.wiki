@@ -1,0 +1,15 @@
+== Configuration goes in the Web.Config file 
+
+=== SectionGroup inside the <configSections> 
+
+This section specifies that there is a class "FW.ErrorHandler.AppErrorsSection" which manage the configuration 
+
+  <configSections>
+    <sectionGroup name="appErrors">
+      <section name="appErrorsSection" 
+               type="FW.ErrorHandler.AppErrorsSection, FW.ErrorHandler" 
+               restartOnExternalChanges="true" 
+               allowLocation="true" 
+               allowDefinition="Everywhere"/>
+    </sectionGroup>
+  </configSections>
