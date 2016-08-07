@@ -3,8 +3,9 @@
 === SectionGroup inside the <configSections> 
 
 This section specifies that:
-- There will be a section "appErrorsSection" defining the configuration
-- That section will be handled by the class "FW.ErrorHandler.AppErrorsSection"
+- There will be a section group "appErrors" defining the configuration
+- It will contain a section "appErrorsSection" 
+- The section will be handled by the class "FW.ErrorHandler.AppErrorsSection", at the assembly "FW.ErrorHandler"
 
   <configSections>
     <sectionGroup name="appErrors">
