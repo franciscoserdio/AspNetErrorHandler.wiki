@@ -1,3 +1,16 @@
+== Configuration goes in the Web.Config file 
+
+=== Instance inside the <configSections> 
+
+This section INSTANTIATE the configuration of the error chain. 
+
+=== Important:
+The responsibility chain stops at the 1st element that
+
+* Specifies breakChain="true" 
+* &&
+* Is successfully processed
+
   <!-- CUSTOM - ERROR HANDLER SECTION DEFINITION -->
   <appErrors>
     <appErrorsSection source="MY APP NAME">
