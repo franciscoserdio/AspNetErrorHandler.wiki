@@ -1,4 +1,4 @@
-=== This are the basics for this design:
+=== These are the basics for this design:
 
 * You can create an intermediate class between System.Web.UI.Page and your web pages. 
   * See TestWeb / App_Code / BasePage.cs
